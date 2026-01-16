@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+}
+
+$bc: yellow, yellowgreen, lightgreen, green, darkgreen, darkblue, blue, lightblue, orange, red, black, white, gray, brown, cyan, lightgray;
+$displays: block, inline, inline-block, flex, grid;
+$jus-align: (
+    st: start,
+    cen: center,
+    end: end,
+    sb: space-between,
+    sa: space-around,
+    se: space-evenly
+);
+$posit: static, absolute, fixed, sticky, relative;
+$txt-dec: (
+    und-l: underline,
+    ev-l: overline,
+    li-thr: line-through,
+    no: none
+);
+
+$flex-direct: (
+    col: column,
+    col-rev: column-reverse,
+    row: row, 
+    row-rev: row-reverse
+);
+$grt: (
+    col: column,
+    col-rev: column-reverse,
+    row: row, 
+    row-rev: row-reverse
+);
+
+.bordern{
+    border: none;
+}
+
+@each $name, $i in $flex-direct{
+    .flex-dir-#{$name}{
+        flex-direction: $i;
+    }
+}
+
+@each $name, $i in $txt-dec{
+    .txt-dec-#{$name}{
+        text-decoration: $i;
+    }
+}
+
+@each $i in $bc {
+    .back-#{$i} {
+        background-color: $i;
+    }
+
+    .col-#{$i} {
+        color: $i;
+    }
+    .bor-col-#{$i}{
+        border-color: $i;
+    }
+}
+
+@each $i in $displays {
+    .#{$i} {
+        display: $i;
+    }
+}
+
+@each $name, $i in $jus-align {
+    .al-it-#{$name} {
+        align-items: $i;
+    }
+
+    .al-cont-#{$name} {
+        align-content: $i;
+    }
+
+    .al-self-#{$name} {
+        align-self: $i;
+    }
+
+    .jus-self-#{$name} {
+        justify-self: $i;
+    }
+
+    .jus-it-#{$name} {
+        justify-items: $i;
+    }
+
+    .jus-cont-#{$name} {
+        justify-content: $i;
+    }
+}
+
+@each $i in $posit {
+    posit-#{$i} {
+        position: $i;
+    }
+}
+
+@for $i from 1 to 1001 {
+    .bor-wid-#{$i}{
+        border-width: #{$i}px;
+    }
+    .br-#{$i}{
+        border-radius: #{$i}px;
+    }
+    .br-f-#{$i}{
+        border-radius: #{$i*1%};
+    }
+    .fs-#{$i}{
+        font-size: #{$i}px;
+    }
+    .gap-#{$i} {
+        gap: #{$i}px;
+    }
+
+    .width-#{$i} {
+        width: #{$i}px;
+    }
+
+    .height-#{$i} {
+        height: #{$i}px;
+    }
+
+    .padd-#{$i} {
+        padding: #{$i}px;
+    }
+
+    .paddt-#{$i} {
+        padding-top: #{$i}px;
+    }
+
+    .paddb-#{$i} {
+        padding-bottom: #{$i}px;
+    }
+
+    .paddl-#{$i} {
+        padding-left: #{$i}px;
+    }
+
+    .paddr-#{$i} {
+        padding-right: #{$i}px;
+    }
+
+    .marg-#{$i} {
+        margin: #{$i}px;
+    }
+
+    .mt-#{$i} {
+        margin-top: #{$i}px;
+    }
+
+    .mb-#{$i} {
+        margin-bottom: #{$i}px;
+    }
+
+    .ml-#{$i} {
+        margin-left: #{$i}px;
+    }
+
+    .mr-#{$i} {
+        margin-right: #{$i}px;
+    }
+
+    .width-f-#{$i} {
+        width: #{$i*1%};
+    }
+
+    .height-f-#{$i} {
+        height: #{$i*1%};
+    }
+
+    .marg-f-#{$i} {
+        margin: #{$i*1%};
+    }
+
+    .mt-f-#{$i} {
+        margin-top: #{$i*1%};
+    }
+
+    .mb-f-#{$i} {
+        margin-bottom: #{$i*1%};
+    }
+
+    .ml-f-#{$i} {
+        margin-left: #{$i*1%};
+    }
+
+    .mr-f-#{$i} {
+        margin-right: #{$i*1%};
+    }
+}
+
+.bg-101 {
+    background-color: #101c26;
+}
+
+.col-101{
+    color: #101c26;
+}
+
+.bord-sol{
+    border-style: solid;
+}
+
+.mj {
+    margin: auto;
+}
+.txt-al{
+    text-align: center;
+}
+.bg-714{
+    background-color: #f3ee5863;
+}
+.bxsh{
+    box-shadow: 0px 0px 7px 4px lightgray;
+}
+.grt{
+    grid-template-columns: repeat(4, 23%);
+    grid-template-rows: repeat(2, auto);
+}
+.col-714{
+    color: #f3ee58bb;
+}
